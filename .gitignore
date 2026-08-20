@@ -1,0 +1,8 @@
+.next
+node_modules
+.venv
+backend/__pycache__
+backend/*.db
+backend/models/*.pkl
+*.pyc
+*.log
